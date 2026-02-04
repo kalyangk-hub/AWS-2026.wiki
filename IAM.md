@@ -24,17 +24,13 @@ Condition | Optional advanced logic that defines when a policy is in effect (e.g
 ## Principal
 
 In AWS IAM, the Principal element defines "who" or "what" is allowed or denied access. It is the "actor" in an AWS request. 
-Medium
-Medium
- +1
-When to Use Principal
+
+### When to Use Principal
 The Principal element is mandatory in certain types of policies but prohibited in others: 
 Required in Resource-Based Policies: Policies attached directly to a resource (e.g., S3 bucket policies, KMS key policies, or IAM Role Trust Policies) must have a Principal to specify who can access that resource.
 Prohibited in Identity-Based Policies: Policies you attach to a specific IAM User, Group, or Role cannot include the Principal element. In these cases, the principal is implicitly the entity the policy is attached to. 
-Medium
-Medium
- +3
-Types of Principals
+
+### Types of Principals
 You can define several types of entities in the Principal block: 
 AWS Accounts: Grants access to an entire account. This allows the administrator of that account to further delegate permissions to their own users.
 Example: "Principal": { "AWS": "arn:aws:iam::123456789012:root" }
@@ -47,8 +43,8 @@ Example: "Principal": { "Federated": "arn:aws:iam::123456789012:oidc-provider/ac
 Wildcard (Anonymous): "Principal": "*" or "Principal": { "AWS": "*" } grants access to anyone. Warning: This can make your resource public and is highly discouraged for write permissions. 
 AWS re:Post
 AWS re:Post
- +7
-Key Technical Behaviors
+
+### Key Technical Behaviors
 Unique IDs: If you delete an IAM user or role mentioned in a resource policy, AWS replaces the ARN with a unique ID (e.g., AIDA... or AROA...) to prevent a new user with the same name from gaining unintended access.
 Cross-Account Access: To allow an identity in Account A to access a resource in Account B, you must specify the principal in Account B's resource policy and grant permissions in Account A's identity policy.
 No Partial Wildcards: You cannot use a wildcard to match part of a name (e.g., user/Alice* is invalid in a Principal field)
