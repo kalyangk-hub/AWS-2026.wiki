@@ -50,7 +50,7 @@ Cross-Account Access: To allow an identity in Account A to access a resource in 
 No Partial Wildcards: You cannot use a wildcard to match part of a name (e.g., user/Alice* is invalid in a Principal field)
 
 
-## ## Explanation - Version 2 
+## Explanation - Version 2 
 **AWS resource-based policies** and **IAM permissions policies** (more precisely called **identity-based policies**) are two primary ways to grant permissions in AWS Identity and Access Management (**IAM**). They serve similar goals—controlling access—but differ in attachment, focus, and ideal use cases.
 
 ### Key Differences
