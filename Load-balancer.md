@@ -10,3 +10,22 @@
   * Operates at layer 3 (Network layer) - IP Protocol
 
 _Some load balancers can be setup as **internal**(private) or **external** (public) ELBs_
+
+## Application Load balancer (V2 - new generation) - 2016- ALB
+* Application load balancers is Layer 7 (HTTP)
+* Load balancing to multiple HTTP applications across machines that are in the **target groups**
+* Load balancing to multiple HTTP applications on the same machine/EC2 instance (ex.containers, ECS)
+* Support for HTTP/2 and WebSocket
+* Supports redirects (ex. from HTTP to HTTPS)
+<img width="3156" height="1722" alt="image" src="https://github.com/user-attachments/assets/f52d6811-9641-4253-95d9-a0f7876b4766" />
+
+### ALB Target Groups
+* EC2 instances (can be managed by auto scaling group)- HTTP
+* ECS tasks (managed by ECS itself) - HTTP
+* Lambda functions - HTTP request is translated into a JSON event
+* Private IP addresses
+
+* ALB can route to multiple target groups
+* **Health checks are at the target group level**
+<img width="1578" height="861" alt="image" src="https://github.com/user-attachments/assets/1b2aeb1b-f00c-4cf8-9933-f5ebdc1ad2f7" />
+
