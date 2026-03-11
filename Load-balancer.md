@@ -44,4 +44,10 @@ _Some load balancers can be setup as **internal**(private) or **external** (publ
 <img width="1578" height="861" alt="image" src="https://github.com/user-attachments/assets/8fb1ac20-156b-4f1a-bab3-f6bf5e7808b8" />
 
 ## ## Gateway Load Balancer
+* Deploy, scale, and manage a fleet of 3rd party network virtual appliaces in AWS
+* Example: firewalls, instrusion detection and prevension systems, deep packet inspection systems, payload manipulation etc.,
+<img width="1578" height="861" alt="image" src="https://github.com/user-attachments/assets/1ec53cea-ea35-431d-86cd-cbd291d2897f" />
+<img width="1578" height="861" alt="image" src="https://github.com/user-attachments/assets/dc3762a9-eae8-4a32-8032-69c56f234d21" />
+
+
 
