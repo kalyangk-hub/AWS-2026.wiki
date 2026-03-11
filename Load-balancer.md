@@ -1,7 +1,7 @@
 4 types of managed load balancers
 
 * Classic load balancer  (V1 - old generation) 200 - CLB **Deprecated**
-* * HTTP, HTTPS, TCP, SSL (secure TCP)
+  * HTTP, HTTPS, TCP, SSL (secure TCP)
 * Application Load balancer (V2 - new generation) - 2016- ALB
 * * HTTP, HTTPs, WebSocket
 * NetWork Load Balancer ( v2-  new gen) - 2017 - NLB
