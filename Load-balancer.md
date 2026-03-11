@@ -17,7 +17,7 @@ _Some load balancers can be setup as **internal**(private) or **external** (publ
 * Load balancing to multiple HTTP applications on the same machine/EC2 instance (ex.containers, ECS)
 * Support for HTTP/2 and WebSocket
 * Supports redirects (ex. from HTTP to HTTPS)
-<img width="3156" height="1722" alt="image" src="https://github.com/user-attachments/assets/f52d6811-9641-4253-95d9-a0f7876b4766" />
+<img width="1578" height="861" alt="image" src="https://github.com/user-attachments/assets/f52d6811-9641-4253-95d9-a0f7876b4766" />
 
 ### ALB Target Groups
 * EC2 instances (can be managed by auto scaling group)- HTTP
@@ -28,4 +28,20 @@ _Some load balancers can be setup as **internal**(private) or **external** (publ
 * ALB can route to multiple target groups
 * **Health checks are at the target group level**
 <img width="1578" height="861" alt="image" src="https://github.com/user-attachments/assets/1b2aeb1b-f00c-4cf8-9933-f5ebdc1ad2f7" />
+
+
+## ## Network Load Balancer (v2)
+* Network Load Balancer (Layer 4) allow to:
+  * Forward TCP & UDP traffic to your instances
+  * Handle millions of request per second
+  * Ultra-low latency
+* NLB has one static IP per AZ and supports assigning Elastic IP (helpful for whitelisting specific IP)
+
+<img width="1578" height="861" alt="image" src="https://github.com/user-attachments/assets/2961e82f-c380-42b2-8438-83d6150e9cf3" />
+<img width="1578" height="861" alt="image" src="https://github.com/user-attachments/assets/2961e82f-c380-42b2-8438-83d6150e9cf3" />
+
+<img width="1578" height="861" alt="image" src="https://github.com/user-attachments/assets/8fb1ac20-156b-4f1a-bab3-f6bf5e7808b8" />
+<img width="1578" height="861" alt="image" src="https://github.com/user-attachments/assets/8fb1ac20-156b-4f1a-bab3-f6bf5e7808b8" />
+
+## ## Gateway Load Balancer
 
