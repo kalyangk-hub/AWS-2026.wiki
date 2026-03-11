@@ -8,3 +8,5 @@
   * TCP, TLS(secure TCP), UDP
 * Gateway Load Balancer - 2020 - GWLB
   * Operates at layer 3 (Network layer) - IP Protocol
+
+_Some load balancers can be setup as **internal**(private) or **external** (public) ELBs_
