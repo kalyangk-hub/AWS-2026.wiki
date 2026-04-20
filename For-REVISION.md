@@ -7,15 +7,19 @@
 * Security Group Rules
 * Reservation of capacity for cost savings when possible
 
-
+Group 2
 * ELB sticky sessions
 * Web clients for storing cookies and making our web app stateless
 * ElastiCache
-> * for storing sessions (alternative: DynamoDB
-> * for caching data from RDS
-> * Multi AZ
+** for storing sessions (alternative: DynamoDB
+** for caching data from RDS
+** Multi AZ
 * RDS
-> * for storing user data
-> * Read replicas for scaling reads
-> * Multi AZ for disaster recovery
+** for storing user data
+** Read replicas for scaling reads
+** Multi AZ for disaster recovery
 * Tight Security with security groups referencing each other
+
+Group 3
+* Aurora Db to have easy Multi-AZ and Read-Replicas
+* Storing data in EBS (Single instance application) vs Storing data in EFS (Distributed application)
