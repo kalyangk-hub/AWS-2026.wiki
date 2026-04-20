@@ -11,7 +11,7 @@ Group 2
 * ELB sticky sessions
 * Web clients for storing cookies and making our web app stateless
 * ElastiCache
-** for storing sessions (alternative: DynamoDB
+* * ** for storing sessions (alternative: DynamoDB
  ** for caching data from RDS
  ** Multi AZ
 * RDS
