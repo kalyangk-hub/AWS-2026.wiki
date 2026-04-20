@@ -15,7 +15,7 @@ Group 2
  ** for caching data from RDS
  ** Multi AZ
 * RDS
-* * for storing user data
+  * for storing user data
  ** Read replicas for scaling reads
  ** Multi AZ for disaster recovery
 * Tight Security with security groups referencing each other
