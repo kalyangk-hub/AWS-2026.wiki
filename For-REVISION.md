@@ -11,13 +11,13 @@ Group 2
 * ELB sticky sessions
 * Web clients for storing cookies and making our web app stateless
 * ElastiCache
- * for storing sessions (alternative: DynamoDB
- * for caching data from RDS
- * Multi AZ
+ ** for storing sessions (alternative: DynamoDB
+ ** for caching data from RDS
+ ** Multi AZ
 * RDS
- * for storing user data
- * Read replicas for scaling reads
- * Multi AZ for disaster recovery
+ ** for storing user data
+ ** Read replicas for scaling reads
+ ** Multi AZ for disaster recovery
 * Tight Security with security groups referencing each other
 
 Group 3
