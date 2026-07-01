@@ -1,9 +1,12 @@
 # Identity and Access Management
 
-<img width="1148" height="608" alt="image" src="https://github.com/user-attachments/assets/1a1ab548-6630-49a6-8eec-07812d5dc5f7" />
+<img width="1106" height="562" alt="image" src="https://github.com/user-attachments/assets/1a1ab548-6630-49a6-8eec-07812d5dc5f7" />
 
 
 IAM can contain Users and Groups. Groups cannot contain another groups, instead only allowed to have Users.
+
+<img width="1106" height="562" alt="image" src="https://github.com/user-attachments/assets/a674dae2-86c9-49e8-abde-f19d5e4aa1a5" />
+
 
 ## IAM Permissions
 * Users or Groups can be assigned JSON documents called **Policies**
