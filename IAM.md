@@ -8,6 +8,9 @@ IAM can contain Users and Groups. Groups cannot contain another groups, instead 
 
 <img width="1106" height="550" alt="image" src="https://github.com/user-attachments/assets/a674dae2-86c9-49e8-abde-f19d5e4aa1a5" />
 
+## User Groups
+<img width="1148" height="608" alt="image" src="https://github.com/user-attachments/assets/c2ec2c1b-ccf8-4900-85f6-03e414fce079" />
+
 
 ## IAM Permissions
 * Users or Groups can be assigned JSON documents called **Policies**
