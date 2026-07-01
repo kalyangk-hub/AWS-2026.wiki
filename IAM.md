@@ -5,6 +5,7 @@
 
 IAM can contain Users and Groups. Groups cannot contain another groups, instead only allowed to have Users.
 
+
 <img width="1106" height="562" alt="image" src="https://github.com/user-attachments/assets/a674dae2-86c9-49e8-abde-f19d5e4aa1a5" />
 
 
