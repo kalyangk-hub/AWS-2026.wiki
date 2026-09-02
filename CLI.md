@@ -1,4 +1,4 @@
-#CLI
+# CLI
 $ aws configure
 Input AWS Access Key ID, AWS Secret Access Key, and Default region name.
 * Use below command to retrieve list of iam users
