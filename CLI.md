@@ -1,3 +1,13 @@
+#CLI
+> aws configure
+Input AWS Access Key ID, AWS Secret Access Key, and Default region name.
+* Use below command to retrieve list of iam users
+> aws iam list-users
+* Use below command to retrieve list of iam users from a specific region
+> aws iam list-users --region [region]
+
+
+
 # CloudShell
 * Cloudshell is an in-built aws CLI which works straight from aws
 * we can create and save any files to Cloudshell which will retain their state ever after restarting
