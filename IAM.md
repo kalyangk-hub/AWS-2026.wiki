@@ -135,3 +135,9 @@ No Partial Wildcards: You cannot use a wildcard to match part of a name (e.g., u
 For official details, check the AWS IAM documentation on [identity-based vs resource-based policies](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_identity-vs-resource.html). This is the clearest canonical source.
 
 Which one are you trying to set up right now—cross-account access, service integration, or something else? I can help refine an example! 🚀
+
+# IAM Roles
+* Some AWS services will need to perform actions on your behalf
+* These are like user, but **intended to be used by AWS Service**s (unlike physical person)
+* Example of scenarions:
+When EC2 needs permissions to access some AWS service, it uses EC2 Instance Roles, likewise Lambda Function Roles, CloudFormation Roles etc.,
