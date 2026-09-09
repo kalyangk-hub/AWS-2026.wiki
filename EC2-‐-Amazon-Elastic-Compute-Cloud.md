@@ -49,6 +49,7 @@ Core Purchase Options
 * Savings Plans - Commit to a consistent amount of usage measured in dollar/hour ($/hr) for a 1- or 3-year term. Offers up to a 72% discount with flexibility across instance families, sizes, and regions.
 * Reserved Instances (RIs): Commit to a specific instance configuration, region, and 1- or 3-year term. Provides billing discounts (up to 72%–75% off) via Standard or Convertible options.
 * Spot Instances - Request spare, unused AWS compute capacity at up to a 90% discount. Ideal for fault-tolerant, flexible, or interruptible workloads, as AWS can reclaim the instance with a 2-minute warning.
+
 Dedicated and Capacity Options
 * Dedicated Hosts - Book an entire **physical server** for your exclusive use. Helpful for strict compliance or bringing existing per-socket/per-core software licenses.
 * Dedicated Instances - Run your instances on hardware isolated at the host level from other AWS accounts. Billed hourly plus an additional fee per active region.
