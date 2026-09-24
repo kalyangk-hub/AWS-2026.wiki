@@ -61,13 +61,13 @@ Another non AWS reference link : https://instances.vantage.sh/
 * Placement groups gives control over the EC2 instance placement strategy.
 * A Placement group can defines the strategy for a group:
 * **Cluster** - cluster instances into a **low-latency group in a single AZ**.
-* * Pros : Great network (10 Gbps bandwidth between the instances)
-* * Cons: If the AZ fails, all instances fails at the same time.
-* * Use case: Big Data job that needs to complete fast. Apps that need extreamely low latency and high network throughput.
+  * Pros : Great network (10 Gbps bandwidth between the instances)
+  * Cons: If the AZ fails, all instances fails at the same time.
+  * Use case: Big Data job that needs to complete fast. Apps that need extreamely low latency and high network throughput.
 * **Spread** - spreads instances across underlying hardware (**max 7 instances per group per AZ**) - critical applications.
-* * Pros: span across AZs. Ec2 Instances are on different physical hardware.
-* * Cons: Limited to 7 instances per AZ per placement group.
-* * Use case: Apps that need maximized high availability. Critical apps where each instance must be isolated from failure.
+  * Pros: span across AZs. Ec2 Instances are on different physical hardware.
+  * Cons: Limited to 7 instances per AZ per placement group.
+  * Use case: Apps that need maximized high availability. Critical apps where each instance must be isolated from failure.
 * **Partition** - spreads instances **across many different partitions** (rely on different sets of racks) within an AZ. **Scales to 100s of EC2 instances per group (Hadoop, Cassandra, Kafka)**
 * **Precision Time** - The Precision Time placement group strategy is an EC2 placement strategy designed for workloads that require microsecond-accurate clock synchronization and nanosecond hardware packet timestamping.
   * Instead of focusing on physical rack isolation (like Partition or Spread), this strategy places your EC2 instances onto specific physical underlying hardware that has direct access to the high-precision time sources built into the [AWS Nitro System] (https://aws.amazon.com/ec2/nitro/).
