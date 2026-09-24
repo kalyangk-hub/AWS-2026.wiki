@@ -69,3 +69,7 @@ Another non AWS reference link : https://instances.vantage.sh/
 * * Cons: Limited to 7 instances per AZ per placement group.
 * * Use case: Apps that need maximized high availability. Critical apps where each instance must be isolated from failure.
 * **Partition** - spreads instances **across many different partitions** (rely on different sets of racks) within an AZ. **Scales to 100s of EC2 instances per group (Hadoop, Cassandra, Kafka)**
+* **Precision Time** - The Precision Time placement group strategy is an EC2 placement strategy designed for workloads that require microsecond-accurate clock synchronization and nanosecond hardware packet timestamping.
+* * Instead of focusing on physical rack isolation (like Partition or Spread), this strategy places your EC2 instances onto specific physical underlying hardware that has direct access to the high-precision time sources built into the [AWS Nitro System] (https://aws.amazon.com/ec2/nitro/).
+* * **Mixing with Other Strategies**
+* * * You can combine a Precision Time placement group with a **Cluster** placement group. By setting the Precision Time group as the parent, you can achieve **ultra-low network latency** and **microsecond-level clock accuracy** simultaneously.
