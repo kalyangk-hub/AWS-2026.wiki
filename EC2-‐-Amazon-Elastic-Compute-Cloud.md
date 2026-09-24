@@ -73,3 +73,6 @@ Another non AWS reference link : https://instances.vantage.sh/
   * Instead of focusing on physical rack isolation (like Partition or Spread), this strategy places your EC2 instances onto specific physical underlying hardware that has direct access to the high-precision time sources built into the [AWS Nitro System] (https://aws.amazon.com/ec2/nitro/).
   * **Mixing with Other Strategies**
     * You can combine a Precision Time placement group with a **Cluster** placement group. By setting the Precision Time group as the parent, you can achieve **ultra-low network latency** and **microsecond-level clock accuracy** simultaneously.
+
+## EC2 Hibernate
+* When an EC2 instance is on EBS volume, and Hibernate is enabled, EC2 instance can put on Hibernate mode. Hibernate mode save OS boot time and also the "uptime" keep counting.
