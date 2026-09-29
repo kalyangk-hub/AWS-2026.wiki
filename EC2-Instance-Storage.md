@@ -8,6 +8,16 @@ They can only be m**outed to one instance** at a time.
 Can be attached or detached to/from EC2 instance.
 One EC2 instance can be linked to multiple EBS volumes.
 
+## EBS Volume Types
+### SSD-Backed Volumes (Transactional Workloads)
+**General Purpose SSD (gp3)**: The default and recommended general-purpose volume. It offers a baseline of 3,000 IOPS and 125 MB/s throughput included in the base price, which can scale independently.
+**General Purpose SSD (gp2)**: The older generation general-purpose volume where performance scales directly with the volume size.
+**Provisioned IOPS SSD (io2 / io2 Block Express)**: Engineered for mission-critical, low-latency, and high-performance databases like SAP HANA and Oracle. It scales up to 256,000 IOPS on Block Express.
+**Provisioned IOPS (I/O Operations Per Second) SSD (io1)**: A legacy high-performance option delivering up to 64,000 IOPS on most instances.
+### HDD-Backed Volumes (Throughput-Intensive Workloads)
+_Note: HDD volumes cannot be used as boot (root) volumes._
+**Throughput Optimized HDD (st1)**: Designed for frequently accessed, throughput-heavy data like MapReduce, Kafka, and log processing.
+**Cold HDD (sc1)**: The lowest-cost option built for large, infrequently accessed cold data sets and archives.
 
 ## EBS Snapshot
 
