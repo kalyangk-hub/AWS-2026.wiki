@@ -10,13 +10,17 @@ One EC2 instance can be linked to multiple EBS volumes.
 
 ## EBS Volume Types
 ### SSD-Backed Volumes (Transactional Workloads)
-**General Purpose SSD (gp3)**: The default and recommended general-purpose volume. It offers a baseline of 3,000 IOPS and 125 MB/s throughput included in the base price, which can scale independently.
+**General Purpose SSD (gp3)(1 GiB - 64 TiB)**: The default and recommended general-purpose volume. It offers a baseline of 3,000 IOPS and 125 MB/s throughput included in the base price, which can scale independently.
+Can increase IOPS up to 80,000 and throughput up to 2000 MiB/s independently.
 
-**General Purpose SSD (gp2)**: The older generation general-purpose volume where performance scales directly with the volume size.
+**General Purpose SSD (gp2)(1 GiB - 16 TiB)**: The older generation general-purpose volume where performance scales directly with the volume size. max IOPS is 16,000.
+3 IOPS per Gib, means at 5,334 GiB we are at the max IOPS.
 
-**Provisioned IOPS SSD (io2 / io2 Block Express)**: Engineered for mission-critical, low-latency, and high-performance databases like SAP HANA and Oracle. It scales up to 256,000 IOPS on Block Express.
+**Provisioned IOPS SSD (io2 / io2 Block Express)(4 GiB - 64 TiB)**: Engineered for mission-critical, low-latency, and high-performance databases like SAP HANA and Oracle. It scales up to 256,000 IOPS on Block Express. **IOPS:GiB ration of 1,000:1**
 
-**Provisioned IOPS (I/O Operations Per Second) SSD (io1)**: A legacy high-performance option delivering up to 64,000 IOPS on most instances.
+**Provisioned IOPS (I/O Operations Per Second) SSD (io1)(4 GiB - 16 TiB)**: A legacy high-performance option delivering up to 64,000 IOPS on most instances. Max PIOPS (Provision IOPS) is 64,000 for Nitro EC2 instances & 32,000 for other.
+Can increase PIOPS independently from storage size; **IOPS:GiB ratio of 50:1**
+
 ### HDD-Backed Volumes (Throughput-Intensive Workloads)
 _Note: HDD volumes cannot be used as boot (root) volumes._
 
