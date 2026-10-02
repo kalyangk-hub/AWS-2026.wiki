@@ -46,3 +46,6 @@ EBS snapshot can be taken from a EBS volume in one AZ/Region and restore it to a
 * Force full initialization of snapshot to have no latency on the first use, but costs more money.
 
 
+## EC2 Instance storage vs EBS
+<img width="731" height="619" alt="image" src="https://github.com/user-attachments/assets/9817ad6d-0da3-42b2-b169-3c9089b88b3c" />
+<img width="731" height="425" alt="image" src="https://github.com/user-attachments/assets/ae497d1f-c46f-4b97-8754-573dcdaa87b8" />
