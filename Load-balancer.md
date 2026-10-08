@@ -49,5 +49,6 @@ _Some load balancers can be setup as **internal**(private) or **external** (publ
 <img width="1578" height="861" alt="image" src="https://github.com/user-attachments/assets/1ec53cea-ea35-431d-86cd-cbd291d2897f" />
 <img width="1578" height="861" alt="image" src="https://github.com/user-attachments/assets/dc3762a9-eae8-4a32-8032-69c56f234d21" />
 
-
+## SSL/ TLS
+<img width="862" height="459" alt="image" src="https://github.com/user-attachments/assets/f6d0c68a-df16-4a5a-821a-1f4142cd021f" />
 
